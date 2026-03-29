@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — FocusTab</title>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@300;400;500&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0d0d0d;
+      --surface: #161616;
+      --border: #2a2a2a;
+      --accent: #c8f135;
+      --text: #e8e8e8;
+      --muted: #555;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html, body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'DM Mono', monospace;
+      min-height: 100vh;
+    }
+
+    body::before {
+      content: '';
+      position: fixed; inset: 0;
+      background-image: repeating-linear-gradient(
+        0deg, transparent, transparent 39px,
+        rgba(255,255,255,0.015) 39px,
+        rgba(255,255,255,0.015) 40px
+      );
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 80px 32px 120px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .header {
+      margin-bottom: 64px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 32px;
+    }
+
+    .logo {
+      font-family: 'Syne', sans-serif;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.3em;
+      color: var(--accent);
+      margin-bottom: 24px;
+    }
+
+    h1 {
+      font-family: 'Syne', sans-serif;
+      font-size: clamp(32px, 5vw, 52px);
+      font-weight: 800;
+      letter-spacing: -1px;
+      line-height: 1.1;
+      color: var(--text);
+    }
+
+    .updated {
+      margin-top: 16px;
+      font-size: 11px;
+      letter-spacing: 0.2em;
+      color: var(--muted);
+    }
+
+    .section {
+      margin-bottom: 48px;
+    }
+
+    .section-num {
+      font-size: 10px;
+      letter-spacing: 0.3em;
+      color: var(--accent);
+      margin-bottom: 12px;
+    }
+
+    h2 {
+      font-family: 'Syne', sans-serif;
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--text);
+      margin-bottom: 16px;
+      letter-spacing: 0.02em;
+    }
+
+    p {
+      font-size: 13px;
+      line-height: 1.9;
+      color: #aaa;
+    }
+
+    .highlight-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--accent);
+      padding: 20px 24px;
+      margin: 24px 0;
+      font-size: 13px;
+      line-height: 1.8;
+      color: var(--text);
+    }
+
+    .divider {
+      border: none;
+      border-top: 1px solid var(--border);
+      margin: 48px 0;
+    }
+
+    .footer {
+      font-size: 11px;
+      color: var(--muted);
+      letter-spacing: 0.1em;
+      padding-top: 32px;
+      border-top: 1px solid var(--border);
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <div class="header">
+      <div class="logo">FOCUSTAB</div>
+      <h1>Privacy<br>Policy</h1>
+      <div class="updated">LAST UPDATED — 2025.01.01</div>
+    </div>
+
+    <div class="section">
+      <div class="section-num">01</div>
+      <h2>収集する情報について</h2>
+      <p>FocusTab は、お客様の個人情報を一切収集しません。氏名・メールアドレス・IPアドレスなど、お客様を特定できる情報の取得は行っておりません。</p>
+      <div class="highlight-box">
+        FocusTab が保存するデータは、お客様がご自身で入力したタスクのテキストのみです。これらのデータはお使いの端末のブラウザ内（localStorage）にのみ保存されます。
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-num">02</div>
+      <h2>データの保存場所</h2>
+      <p>すべてのデータはお客様の端末内にローカル保存されます。外部サーバー・クラウドサービス・第三者へのデータ送信は一切行いません。インターネット接続がなくても動作します。</p>
+    </div>
+
+    <div class="section">
+      <div class="section-num">03</div>
+      <h2>第三者への情報提供</h2>
+      <p>FocusTab は、いかなる第三者にもお客様のデータを販売・提供・開示しません。</p>
+    </div>
+
+    <div class="section">
+      <div class="section-num">04</div>
+      <h2>広告について</h2>
+      <p>本拡張機能は広告を表示する場合があります。広告の表示にあたり、お客様の閲覧履歴や個人情報を広告配信業者に提供することはありません。</p>
+    </div>
+
+    <div class="section">
+      <div class="section-num">05</div>
+      <h2>データの削除</h2>
+      <p>保存されたタスクデータは、拡張機能のアンインストール、またはブラウザの「サイトデータを消去」操作により完全に削除されます。</p>
+    </div>
+
+    <div class="section">
+      <div class="section-num">06</div>
+      <h2>ポリシーの変更</h2>
+      <p>本プライバシーポリシーは予告なく変更される場合があります。変更後のポリシーはこのページに掲載された時点で効力を生じるものとします。</p>
+    </div>
+
+    <div class="section">
+      <div class="section-num">07</div>
+      <h2>お問い合わせ</h2>
+      <p>プライバシーに関するご質問は、Chrome ウェブストアのサポートページよりお問い合わせください。</p>
+    </div>
+
+    <div class="footer">
+      &copy; FocusTab. All rights reserved.
+    </div>
+
+  </div>
+</body>
+</html>
